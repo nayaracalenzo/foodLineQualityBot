@@ -1,0 +1,23 @@
+data,lote,produto,linha,temperatura,quantidade_produzida,perda_kg,operador,turno
+2026-05-10,L001,Biscoito Recheado,Linha 1,28,1200,12,Carlos,Manhã
+2026-05-10,L002,Macarrao Espaguete,Linha 2,35,800,80,Ana,Tarde
+2026-05-10,L003,Salgadinho Queijo,Linha 3,22,1500,5,Joao,Noite
+2026-05-10,L004,Torrada Integral,Linha 1,29,1100,18,Marcos,Manhã
+2026-05-10,L005,Bolacha,Linha 2,31,950,60,Fernanda,Tarde
+2026-05-10,L006,Miojo Carne,Linha 4,26,1400,9,Paulo,Noite
+2026-05-10,L007,Snack Milho,Linha 3,33,870,72,Juliana,Manhã
+2026-05-10,L008,Biscoito Chocolate,Linha 1,27,1600,14,Rafael,Tarde
+2026-05-10,L009,Macarrao Espaguete Espaguete,Linha 2,24,1800,20,Patricia,Noite
+2026-05-10,L010,Salgadinho Bacon,Linha 3,38,700,95,Lucas,Manhã
+2026-05-11,L011,Biscoito Recheado,Linha 1,28,1250,10,Carlos,Manhã
+2026-05-11,L012,Macarrao Espaguete,Linha 2,32,920,55,Ana,Tarde
+2026-05-11,L013,Salgadinho Queijo,Linha 3,21,1480,6,Joao,Noite
+2026-05-11,L014,Torrada Integral,Linha 1,30,980,40,Marcos,Manhã
+2026-05-11,L015,Bolacha,Linha 2,29,1300,15,Fernanda,Tarde
+2026-05-11,L016,Miojo Carne,Linha 4,27,1450,11,Paulo,Noite
+2026-05-11,L017,Snack Milho,Linha 3,34,850,68,Juliana,Manhã
+2026-05-11,L018,Biscoito Chocolate,Linha 1,26,1580,13,Rafael,Tarde
+2026-05-11,L019,Macarrao Espaguete Espaguete,Linha 2,25,1700,18,Patricia,Noite
+2026-05-11,L020,Salgadinho Bacon,Linha 3,37,760,90,Lucas,Manhã
+2026-05-12,L021,Biscoito Recheado,Linha 1,27,1280,12,Carlos,Manhã
+2026-05-12,L022,Macarrao Espaguete,Linha 2,36,780,85,Ana,Tarde

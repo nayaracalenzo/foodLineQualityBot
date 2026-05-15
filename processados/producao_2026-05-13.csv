@@ -1,0 +1,3 @@
+data,lote,produto,linha,temperatura,quantidade_produzida,perda_kg,operador,turno
+2026-05-13,L001,Biscoito Recheado,Linha 1,28,1200,12,Carlos,Manhã
+2026-05-13,L002,Macarrao Instantaneo,Linha 2,36,800,80,Ana,Tarde

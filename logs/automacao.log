@@ -1,0 +1,84 @@
+2026-05-13 19:51:01,276 - INFO - Iniciando automação de qualidade
+2026-05-13 19:51:01,281 - INFO - Arquivo carregado com 22 registros
+2026-05-13 19:51:01,282 - INFO - Lote aprovado | Data: 2026-05-10 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 19:51:03,291 - INFO - Lote aprovado | Data: 2026-05-10 | Lote: L003 | Produto: Salgadinho Queijo
+2026-05-13 19:51:03,291 - INFO - Lote aprovado | Data: 2026-05-10 | Lote: L004 | Produto: Torrada Integral
+2026-05-13 19:51:05,163 - INFO - Lote aprovado | Data: 2026-05-10 | Lote: L006 | Produto: Miojo Carne
+2026-05-13 19:51:06,859 - INFO - Lote aprovado | Data: 2026-05-10 | Lote: L008 | Produto: Biscoito Chocolate
+2026-05-13 19:51:06,859 - INFO - Lote aprovado | Data: 2026-05-10 | Lote: L009 | Produto: Macarrao Espaguete Espaguete
+2026-05-13 19:51:08,739 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L011 | Produto: Biscoito Recheado
+2026-05-13 19:51:10,239 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L013 | Produto: Salgadinho Queijo
+2026-05-13 19:51:10,240 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L014 | Produto: Torrada Integral
+2026-05-13 19:51:10,240 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L015 | Produto: Bolacha
+2026-05-13 19:51:10,241 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L016 | Produto: Miojo Carne
+2026-05-13 19:51:11,976 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L018 | Produto: Biscoito Chocolate
+2026-05-13 19:51:11,976 - INFO - Lote aprovado | Data: 2026-05-11 | Lote: L019 | Produto: Macarrao Espaguete Espaguete
+2026-05-13 19:51:13,823 - INFO - Lote aprovado | Data: 2026-05-12 | Lote: L021 | Produto: Biscoito Recheado
+2026-05-13 19:51:15,999 - INFO - Automação finalizada | Inconsistências encontradas: 8
+2026-05-13 20:38:10,425 - INFO - Iniciando automação de qualidade
+2026-05-13 20:39:46,654 - INFO - Iniciando automação de qualidade
+2026-05-13 20:48:32,405 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:53:11,828 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:53:11,838 - INFO - Iniciando automação de qualidade
+2026-05-13 20:53:11,853 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:53:11,854 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:53:11,854 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:53:15,145 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:53:15,146 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:53:15,146 - INFO - Bot agendado finalizado
+2026-05-13 20:54:15,148 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:54:15,159 - INFO - Iniciando automação de qualidade
+2026-05-13 20:54:15,171 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:54:15,174 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:54:15,175 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:54:16,899 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:54:16,900 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:54:16,901 - INFO - Bot agendado finalizado
+2026-05-13 20:55:16,901 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:55:16,911 - INFO - Iniciando automação de qualidade
+2026-05-13 20:55:16,931 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:55:16,933 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:55:16,934 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:55:18,689 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:55:18,690 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:55:18,690 - INFO - Bot agendado finalizado
+2026-05-13 20:56:18,691 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:56:18,701 - INFO - Iniciando automação de qualidade
+2026-05-13 20:56:18,712 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:56:18,713 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:56:18,714 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:56:20,761 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:56:20,762 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:56:20,763 - INFO - Bot agendado finalizado
+2026-05-13 20:57:20,764 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:57:20,767 - INFO - Iniciando automação de qualidade
+2026-05-13 20:57:20,770 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:57:20,771 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:57:20,771 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:57:22,478 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:57:22,479 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:57:22,480 - INFO - Bot agendado finalizado
+2026-05-13 20:58:22,481 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:58:22,491 - INFO - Iniciando automação de qualidade
+2026-05-13 20:58:22,519 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:58:22,522 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:58:22,523 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:58:24,221 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:58:24,222 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:58:24,223 - INFO - Bot agendado finalizado
+2026-05-13 20:59:24,224 - INFO - Bot agendado iniciado às 17h
+2026-05-13 20:59:24,234 - INFO - Iniciando automação de qualidade
+2026-05-13 20:59:24,254 - INFO - Arquivo carregado com 2 registros
+2026-05-13 20:59:24,258 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 20:59:24,258 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 20:59:26,201 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 20:59:26,202 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 20:59:26,203 - INFO - Bot agendado finalizado
+2026-05-13 21:00:26,204 - INFO - Bot agendado iniciado às 17h
+2026-05-13 21:00:26,213 - INFO - Iniciando automação de qualidade
+2026-05-13 21:00:26,222 - INFO - Arquivo carregado com 2 registros
+2026-05-13 21:00:26,224 - INFO - Lote aprovado | Data: 2026-05-13 | Lote: L001 | Produto: Biscoito Recheado
+2026-05-13 21:00:26,225 - WARNING - Não conformidade encontrada | Data: 2026-05-13 | Lote: L002 | Produto: Macarrao Instantaneo | Problemas: Temperatura acima do limite | Perda acima do limite | Produção abaixo do esperado
+2026-05-13 21:00:27,984 - INFO - Arquivo movido para: processados\producao_2026-05-13.csv
+2026-05-13 21:00:27,984 - INFO - Automação finalizada | Inconsistências encontradas: 1
+2026-05-13 21:00:27,984 - INFO - Bot agendado finalizado
